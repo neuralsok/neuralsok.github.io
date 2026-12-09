@@ -10,6 +10,7 @@
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
 - [Archive (1 episodes)](https://neural.sok.lv/archive/)
+- [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)
 

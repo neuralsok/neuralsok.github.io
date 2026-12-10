@@ -18,6 +18,7 @@
 - https://www.sok.lv/ (Hub & Live Telemetry)
 - https://be850.sok.lv/ (Book850)
 - https://eli5.sok.lv/ (ELI5)
+- https://arcana.sok.lv/ (Arcana 3-Card Tarot)
 - https://skychapter.sok.lv/ (Sky Chapter)
 - https://vita.sok.lv/ (Vita)
 - https://papersky.sok.lv/ (Paper Sky)

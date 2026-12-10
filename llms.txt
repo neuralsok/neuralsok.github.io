@@ -1,15 +1,15 @@
 # neural.sok.lv — Profi-ELI5 AI Serial
 
-> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-09.
+> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-10.
 > Part of the sok.lv network (https://www.sok.lv/).
 
-## Latest Episode (2026-12-09)
-- [Sparse Edit Maps Deliver Fast, Drift-Free Multi-Turn Image Editing](https://neural.sok.lv/episodes/2026-12-09/)
-- Focus: Multimodal
+## Latest Episode (2026-12-10)
+- [A Simple World Action Model Strips Out Denoising for Fast Control](https://neural.sok.lv/episodes/2026-12-10/)
+- Focus: Agentic Systems
 
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
-- [Archive (1 episodes)](https://neural.sok.lv/archive/)
+- [Archive (2 episodes)](https://neural.sok.lv/archive/)
 - [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)

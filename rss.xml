@@ -4,7 +4,7 @@
 <link>https://neural.sok.lv/</link>
 <description>Profi-ELI5 daily AI briefings: Was -&gt; Is -&gt; Will Be, primary arXiv &amp; Hugging Face papers, and worked under-the-hood mechanics.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 02:45:53 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:35:36 +0000</lastBuildDate>
 <item><title>Behavioral Hijacking of World Models</title><link>https://neural.sok.lv/episodes/2026-12-11/</link><guid isPermaLink="true">https://neural.sok.lv/episodes/2026-12-11/</guid><description>A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations.</description><pubDate>Fri, 11 Dec 2026 03:00:00 +0000</pubDate></item>
 <item><title>A Simple World Action Model Strips Out Denoising for Fast Control</title><link>https://neural.sok.lv/episodes/2026-12-10/</link><guid isPermaLink="true">https://neural.sok.lv/episodes/2026-12-10/</guid><description>A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</description><pubDate>Thu, 10 Dec 2026 03:00:00 +0000</pubDate></item>
 <item><title>Sparse Edit Maps Deliver Fast, Drift-Free Multi-Turn Image Editing</title><link>https://neural.sok.lv/episodes/2026-12-09/</link><guid isPermaLink="true">https://neural.sok.lv/episodes/2026-12-09/</guid><description>A sparse editing approach updates only latent tokens for local changes, cutting diffusion costs and preventing drift.</description><pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate></item>

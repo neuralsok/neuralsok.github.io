@@ -1,15 +1,15 @@
 # neural.sok.lv — Profi-ELI5 AI Serial
 
-> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-10.
+> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-11.
 > Part of the sok.lv network (https://www.sok.lv/).
 
-## Latest Episode (2026-12-10)
-- [A Simple World Action Model Strips Out Denoising for Fast Control](https://neural.sok.lv/episodes/2026-12-10/)
+## Latest Episode (2026-12-11)
+- [Behavioral Hijacking of World Models](https://neural.sok.lv/episodes/2026-12-11/)
 - Focus: Agentic Systems
 
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
-- [Archive (2 episodes)](https://neural.sok.lv/archive/)
+- [Archive (3 episodes)](https://neural.sok.lv/archive/)
 - [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)

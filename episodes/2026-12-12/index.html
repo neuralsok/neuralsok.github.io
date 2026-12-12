@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Consent Mode v2: denied by default -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied',
+    ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500});
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJ0Y7GCCC3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TJ0Y7GCCC3');
+</script>
+<title>Context-Aware Sparse Inference Accelerates Pretrained Visual Editors | neural.sok.lv</title>
+<meta name="description" content="SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.">
+<link rel="canonical" href="https://neural.sok.lv/episodes/2026-12-12/">
+<link rel="alternate" type="application/rss+xml" title="Neural (neural.sok.lv)" href="https://neural.sok.lv/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Context-Aware Sparse Inference Accelerates Pretrained Visual Editors | neural.sok.lv">
+<meta property="og:description" content="SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.">
+<meta property="og:url" content="https://neural.sok.lv/episodes/2026-12-12/">
+<meta property="og:site_name" content="Neural">
+<meta property="og:image" content="https://neural.sok.lv/assets/neural-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0E1A">
+<style>:root{--bg-base:#0B0E1A;--bg-surface:#11162B;--bg-elevated:#1A223D;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#232B45;--accent:#38BDF8;--accent-2:#818CF8;--badge-bg:rgba(56,189,248,.14);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}*{box-sizing:border-box}body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(840px 300px at 14% -80px,rgba(56,189,248,.11),transparent 72%),radial-gradient(640px 240px at 92% -60px,rgba(129,140,248,.10),transparent 72%);color:var(--text-main)}main{max-width:48rem;margin:0 auto;padding:2.5rem 1.25rem}h1{font-size:clamp(1.75rem,4.5vw,2.25rem);line-height:1.2;margin:.35rem 0 .6rem}.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.45rem}.sec{margin:1.75rem 0 .75rem;font-size:.82rem;color:var(--accent-2);text-transform:uppercase;letter-spacing:.1em;font-weight:700}.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(56,189,248,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.nav{display:flex;flex-wrap:wrap;gap:.35rem .9rem;font-size:.9rem;margin:0 0 1.7rem;color:var(--text-muted);padding:.6rem .9rem;background:var(--bg-surface);border:1px solid var(--border);border-radius:10px}.nav a{color:var(--accent);text-decoration:none;font-weight:500}.nav a:hover{color:var(--accent-2)}.tldr{background:linear-gradient(135deg,rgba(56,189,248,.10),rgba(129,140,248,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.95rem 1.15rem;margin:0 0 1.4rem;font-size:.97rem}.tldr strong{color:var(--accent-2);margin-right:.35rem}.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.35rem}.card h2,.card h3{margin:.1rem 0 .65rem;color:var(--text-main)}.card p{margin:.6rem 0}.card ul{margin:.45rem 0;padding-left:1.25rem}.card li{margin:.38rem 0}a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}a:hover{color:var(--accent-2)}.wiw{border-left:3px solid var(--accent-2)}details.profi summary{cursor:pointer;font-size:1.12rem;font-weight:700;list-style:none;color:var(--accent)}details.profi summary::-webkit-details-marker{display:none}details.profi summary::after{content:' ▾';color:var(--accent-2);font-size:.95rem}details.profi .profi-body{margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--border)}.playlist-card{border-color:rgba(56,189,248,.35)}.btn{display:inline-block;background:var(--accent);color:#0B0E1A;border-radius:999px;padding:.55rem 1.2rem;text-decoration:none;font-weight:700;margin:.4rem .5rem 0 0}.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}.mast{margin:0 0 1.35rem}.mast-meta{color:var(--text-muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.2em;margin:0 0 .5rem}.note{color:var(--text-muted);font-size:.9rem;margin:.8rem 0 0}table{width:100%;border-collapse:collapse;font-size:.93rem}th,td{text-align:left;padding:.5rem;border-bottom:1px solid var(--border)}th{color:var(--text-muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}.ad-slot{margin:1.5rem 0}.aff-card{background:var(--bg-surface);border:1px solid var(--border);border-left:3px solid var(--accent-2);border-radius:12px;padding:.95rem 1.15rem;margin:1.25rem 0;font-size:.92rem}.aff-card .aff-head{margin:0 0 .35rem}.aff-meta,.aff-disc{color:var(--text-muted);font-size:.82rem;margin:.35rem 0 0}.stack-box{margin-top:1.1rem;padding-top:.85rem;border-top:1px dashed var(--border)}.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr));gap:.95rem;margin:1rem 0 1.5rem}.tool-card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.15rem 1.25rem;display:flex;flex-direction:column;justify-content:space-between}.tool-card:hover{border-color:var(--accent)}#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}#ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#0B0E1A;cursor:pointer;margin-left:.3rem}#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebSite", "name": "Neural (neural.sok.lv)", "url": "https://neural.sok.lv/", "publisher": {"@type": "Organization", "name": "KraSer"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Context-Aware Sparse Inference Accelerates Pretrained Visual Editors", "description": "SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.", "image": "https://neural.sok.lv/assets/neural-og.png", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "Neural (sok.lv)"}, "mainEntityOfPage": "https://neural.sok.lv/episodes/2026-12-12/", "articleSection": "Efficiency", "citation": "https://huggingface.co/papers/2612.16694"}
+</script>
+</head>
+<body>
+<main>
+<nav class="nav" aria-label="Site"><a href="https://neural.sok.lv/">neural home</a> &middot; <a href="https://neural.sok.lv/archive/">archive</a> &middot; <a href="https://neural.sok.lv/tools/">tools</a> &middot; <a href="https://www.sok.lv/">www.sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a></nav>
+<header class="mast">
+<p class="mast-meta">Profi-ELI5 AI Serial &middot; 12 December 2026</p>
+<span class="badge">Neural &middot; Efficiency</span>
+<h1>Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</h1>
+</header>
+<div class="tldr"><strong>Key Signal</strong>SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</div>
+<section class="card wiw">
+<h2>Was &rarr; Is &rarr; Will Be</h2>
+<p><strong>Was:</strong> Pretrained image editing pipelines treated every local adjustment as a full-image problem, passing all spatial tokens through dense transformer blocks and wasting massive compute on unchanged background pixels.</p>
+<p><strong>Is:</strong> SLICE isolates the edit by dynamically identifying selected image tokens and their necessary context, executing sparse inference steps combined with periodic dense evaluations to prevent error accumulation or visual drift.</p>
+<p><strong>Will Be:</strong> Engineers can integrate plug-and-play sparsity layers into existing generative editing architectures, dropping latency for interactive localized modifications without undertaking expensive fine-tuning cycles.</p>
+</section>
+<section class="card">
+<h2>How It Works Under the Hood</h2>
+<p>Modern visual editors rely on heavy diffusion or autoregressive transformer backbones where every token attends to every other token at each layer. When a user requests a localized edit (such as changing an object in one corner of an image), the vast majority of spatial tokens remain functionally identical to the source image.</p>
+<p>Imagine an image grid divided into a $10 \times 10$ token matrix (100 tokens total), where an edit is requested strictly inside a localized $2 \times 2$ bounding box. Instead of running a full $100 \times 100$ attention matrix and dense feedforward passes across all layers, SLICE selects the active region plus a buffer of context tokens (say, 25 tokens total). For most inference steps, the model processes only these 25 tokens, drastically reducing floating-point operations. To ensure background consistency and prevent drift from missing global context, the system periodically triggers a full dense evaluation across all 100 tokens at designated schedule intervals.</p>
+<div class="stack-box"><p><span class="badge">Try It Yourself / Stack</span></p><p><strong><a href="https://www.alibabacloud.com/campaign/benefits?referral_code=A928PS" target="_blank" rel="sponsored nofollow noopener">Alibaba Cloud</a></strong> &mdash; Run Qwen open-weight models, GPU inference clusters, and scalable API endpoints without maintaining bare-metal hardware.</p><p class="aff-disc"><a href="https://www.alibabacloud.com/campaign/benefits?referral_code=A928PS" target="_blank" rel="sponsored nofollow noopener">Explore Alibaba Cloud &rarr;</a> &middot; <a href="https://neural.sok.lv/tools/">All AI tools</a> &middot; <span>Referral link · Partner cloud benefits may apply</span></p></div>
+</section>
+<details class="card profi">
+<summary>Profi (tap)</summary>
+<div class="profi-body">
+<ul><li><strong>Architecture &amp; Constraints:</strong> Designed specifically for pretrained local visual editors; eliminates the need for retraining by operating directly on inference-time token routing and scheduling dense checks to arrest drift.</li><li>[OpenAI News: Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra): OpenAI released GPT-6.3 Astra as its new flagship model built for tackling the hardest enterprise and engineering workflows.</li><li>[OpenAI News: Mozilla Firefox Security](https://openai.com/business/customer-stories/mozilla-firefox-security): Mozilla reported uncovering 146 Firefox bugs in about three weeks using GPT-6 Cyber, with browser engineers vetting and reviewing all fixes.</li><li>[Google DeepMind Blog: Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/): DeepMind detailed CANOS-PST and CANOS-Switch, two systems engineered to help grid operators relieve power grid congestion within milliseconds.</li></ul>
+</div>
+</details>
+<div class="card playlist-card"><h2>Watch in Playlist</h2><p><a href="https://www.youtube.com/watch?v=CTB1mMpEO_s&amp;list=PLCn5VYzuwIfw" rel="noopener noreferrer">The ONLY Private AI Workspace You Need! (Msty Studio Full Walkthrough)</a> in <a href="https://www.youtube.com/playlist?list=PLCn5VYzuwIfw" rel="noopener noreferrer">KraSer — AI</a></p><p><a class="btn" href="https://www.youtube.com/watch?v=CTB1mMpEO_s&amp;list=PLCn5VYzuwIfw" rel="noopener noreferrer">Watch in Playlist &rarr;</a><a class="btn ghost" href="https://www.youtube.com/playlist?list=PLCn5VYzuwIfw" rel="noopener noreferrer">Open full AI series</a></p></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://eli5.sok.lv/appanage-math-trap/">ELI5</a>:</strong> <a href="https://eli5.sok.lv/appanage-math-trap/">The Medieval Rule That Mathematically Broke an Empire!</a> &mdash; <span class="rel-desc">Imagine you bake a giant pizza, but every time a parent passes it down, they slice it equally among all their children.</span></li><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-25/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-25/">Sky Chapter · Chapter 5 / Day 5 — “The Moon Changes Rooms”</a> &mdash; <span class="rel-desc">The full Moon packs up and moves house — out of Taurus, into Gemini, still 99.8% lit and standing across from the Sagittarius...</span></li></ul></aside>
+<section class="card">
+<h2>Sources &amp; Primary Papers</h2>
+<ul><li>[Hugging Face Paper Page](https://huggingface.co/papers/2612.16694)</li><li>[arXiv Abstract](https://arxiv.org/abs/2612.16694)</li><li>[OpenAI GPT-6.3 Astra Announcement](https://openai.com/index/introducing-gpt-6-3-astra)</li><li>[Mozilla and GPT-6 Cyber Customer Story](https://openai.com/business/customer-stories/mozilla-firefox-security)</li><li>[OpenAI San Francisco Housing Investment](https://openai.com/index/investing-in-san-francisco-housing)</li><li>[Google DeepMind Power Grid Congestion Blog](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)</li><li>[KraSer AI YouTube Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)</li><li>[Msty Studio Walkthrough Video](https://www.youtube.com/watch?v=CTB1mMpEO_s)</li></ul>
+</section>
+<aside class="ad-slot ad-aads" aria-label="Sponsored placement">
+<div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
+  <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
+          style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
+</div>
+</aside>
+<aside class="card aff-card aff-neural-footer" aria-label="Recommended Stack"><p class="aff-head"><span class="badge">Recommended Stack</span> <span class="aff-meta">&middot; Cloud GPU &amp; Model APIs</span></p><p><strong><a href="https://www.alibabacloud.com/campaign/benefits?referral_code=A928PS" target="_blank" rel="sponsored nofollow noopener">Alibaba Cloud</a></strong> &mdash; Run Qwen open-weight models, GPU inference clusters, and scalable API endpoints without maintaining bare-metal hardware.</p><p class="aff-disc"><a href="https://www.alibabacloud.com/campaign/benefits?referral_code=A928PS" target="_blank" rel="sponsored nofollow noopener">Explore Alibaba Cloud &rarr;</a> &middot; <a href="https://neural.sok.lv/tools/">Browse AI stack</a> &middot; <span>Referral link · Partner cloud benefits may apply</span></p></aside>
+<footer>&copy; 2026 neural.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://neural.sok.lv/">home</a> &middot; <a href="https://neural.sok.lv/archive/">archive</a> &middot; <a href="https://neural.sok.lv/tools/">tools</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+</main>
+<div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
+<script>
+(function(){
+  var box = document.getElementById('ck');
+  function save(v){ try{ localStorage.setItem('ck', v); }catch(e){ } box.hidden = true; }
+  var s = null; try{ s = localStorage.getItem('ck'); }catch(e){ }
+  if (s === 'ok' && window.gtag) { gtag('consent', 'update', {analytics_storage: 'granted'}); }
+  if (box) {
+    box.hidden = !!s;
+    document.getElementById('ck-ok').onclick = function(){ save('ok'); if (window.gtag) { gtag('consent', 'update', {analytics_storage: 'granted'}); } };
+    document.getElementById('ck-no').onclick = function(){ save('no'); };
+  }
+})();
+</script>
+<script type="text/javascript">
+var infolinks_pid = 3450404;
+var infolinks_wsid = 0;
+</script>
+<script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
+</body>
+</html>

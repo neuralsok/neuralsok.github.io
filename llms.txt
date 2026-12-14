@@ -1,15 +1,15 @@
 # neural.sok.lv — Profi-ELI5 AI Serial
 
-> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-13.
+> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-14.
 > Part of the sok.lv network (https://www.sok.lv/).
 
-## Latest Episode (2026-12-13)
-- [Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation](https://neural.sok.lv/episodes/2026-12-13/)
-- Focus: Multimodal
+## Latest Episode (2026-12-14)
+- [LatentCommBench: Exposing the Cost and Reality of Multi-Agent Latent Spaces](https://neural.sok.lv/episodes/2026-12-14/)
+- Focus: Agentic Systems
 
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
-- [Archive (5 episodes)](https://neural.sok.lv/archive/)
+- [Archive (6 episodes)](https://neural.sok.lv/archive/)
 - [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)

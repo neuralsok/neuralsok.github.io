@@ -1,15 +1,15 @@
 # neural.sok.lv — Profi-ELI5 AI Serial
 
-> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-16.
+> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-17.
 > Part of the sok.lv network (https://www.sok.lv/).
 
-## Latest Episode (2026-12-16)
-- [HiDream Video Bridges Physical Dynamics and Interactive Agentic Worlds](https://neural.sok.lv/episodes/2026-12-16/)
-- Focus: Multimodal
+## Latest Episode (2026-12-17)
+- [AS1Bench Exposes System-One Bottlenecks Across Full Agent Lifecycles](https://neural.sok.lv/episodes/2026-12-17/)
+- Focus: Agentic Systems
 
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
-- [Archive (8 episodes)](https://neural.sok.lv/archive/)
+- [Archive (9 episodes)](https://neural.sok.lv/archive/)
 - [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)

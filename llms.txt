@@ -1,15 +1,15 @@
 # neural.sok.lv — Profi-ELI5 AI Serial
 
-> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-21.
+> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2026-12-22.
 > Part of the sok.lv network (https://www.sok.lv/).
 
-## Latest Episode (2026-12-21)
-- [Self-Improving Search Agents via Policy-Guided Task Synthesis](https://neural.sok.lv/episodes/2026-12-21/)
-- Focus: Agentic Systems
+## Latest Episode (2026-12-22)
+- [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://neural.sok.lv/episodes/2026-12-22/)
+- Focus: Efficiency
 
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
-- [Archive (13 episodes)](https://neural.sok.lv/archive/)
+- [Archive (14 episodes)](https://neural.sok.lv/archive/)
 - [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)

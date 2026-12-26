@@ -4,7 +4,7 @@
 <link>https://neural.sok.lv/</link>
 <description>Profi-ELI5 daily AI briefings: Was -&gt; Is -&gt; Will Be, primary arXiv &amp; Hugging Face papers, and worked under-the-hood mechanics.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 02:46:31 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 16:12:55 +0000</lastBuildDate>
 <item><title>RSIBench: Can Language Model Agents Recursively Improve Their Own Test Harnesses?</title><link>https://neural.sok.lv/episodes/2026-12-26/</link><guid isPermaLink="true">https://neural.sok.lv/episodes/2026-12-26/</guid><description>Evaluating recursive self-improvement in LLM agents reveals uneven transfer when editing harnesses.</description><pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate></item>
 <item><title>Did Your LLM Really Forget? Tracking Factual Recall Across Post-Training</title><link>https://neural.sok.lv/episodes/2026-12-25/</link><guid isPermaLink="true">https://neural.sok.lv/episodes/2026-12-25/</guid><description>Tracking individual factual recall probabilities across intermediate post-training checkpoints reveals hidden fluctuations.</description><pubDate>Fri, 25 Dec 2026 03:00:00 +0000</pubDate></item>
 <item><title>One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking</title><link>https://neural.sok.lv/episodes/2026-12-24/</link><guid isPermaLink="true">https://neural.sok.lv/episodes/2026-12-24/</guid><description>UniCal maps heterogeneous surrogate refusal structures into shared cross-model refusal coordinates for amortized multimodal jailbreaking.</description><pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate></item>

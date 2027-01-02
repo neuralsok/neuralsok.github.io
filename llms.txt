@@ -1,15 +1,15 @@
 # neural.sok.lv — Profi-ELI5 AI Serial
 
-> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2027-01-01.
+> Daily AI engineering briefings ('Was -> Is -> Will Be' + worked mechanics). Updated 2027-01-02.
 > Part of the sok.lv network (https://www.sok.lv/).
 
-## Latest Episode (2027-01-01)
-- [Rethinking Scene Graphs in the Foundation Model Era](https://neural.sok.lv/episodes/2027-01-01/)
-- Focus: Multimodal
+## Latest Episode (2027-01-02)
+- [MetaEnv: Optimizing Human-Oriented Worlds for Native AI Agents](https://neural.sok.lv/episodes/2027-01-02/)
+- Focus: Agentic Systems
 
 ## Primary Navigation
 - [Home](https://neural.sok.lv/)
-- [Archive (24 episodes)](https://neural.sok.lv/archive/)
+- [Archive (25 episodes)](https://neural.sok.lv/archive/)
 - [Recommended AI Tools & Stack](https://neural.sok.lv/tools/)
 - [YouTube AI Playlist](https://www.youtube.com/playlist?list=PLCn5VYzuwIfw)
 - [RSS](https://neural.sok.lv/rss.xml) | [Sitemap](https://neural.sok.lv/sitemap.xml)
